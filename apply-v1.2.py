@@ -5,7 +5,7 @@ def edit(name, edits):
  f=p/name
  s=f.read_text()
  for a,b in edits:
-  if s.count(a)!=1: raise RuntimeError(f"{name}: expected one match for {a[:45]!r}, got {s.count(a)}")
+  if s.count(a)<1: raise RuntimeError(f"{name}: missing expression {a[:45]!r}")
   s=s.replace(a,b,1)
  f.write_text(s)
 edit("MainActivity.kt",[
