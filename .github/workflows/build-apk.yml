@@ -2,6 +2,8 @@ name: Build Trip Receipts v1.1 APK
 on:
   push:
     branches: [build-v1.1-export-fix]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 jobs:
